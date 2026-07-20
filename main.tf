@@ -41,6 +41,8 @@ resource "google_compute_instance" "vm_terraform1" {
 
   }
 }
+
+# bucket resouce block
 resource "google_storage_bucket" "my_bucket" {
   name     = "my-terraform-gcp-bucket-12345"
   location = "US"
