@@ -41,3 +41,13 @@ resource "google_compute_instance" "vm_terraform1" {
 
   }
 }
+resource "google_storage_bucket" "my_bucket" {
+  name     = "my-terraform-gcp-bucket-12345"
+  location = "US"
+
+  uniform_bucket_level_access = true
+
+  versioning {
+    enabled = true
+  }
+}
